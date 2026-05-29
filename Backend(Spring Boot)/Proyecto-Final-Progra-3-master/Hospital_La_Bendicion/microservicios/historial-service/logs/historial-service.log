@@ -1,0 +1,263 @@
+'2026-05-28 00:01:33 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 00:06:33 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 00:11:33 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 00:16:33 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 00:21:33 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:18:06 {main} INFO  c.u.m.h.HistorialServiceApplication - Starting HistorialServiceApplication using Java 17.0.12 with PID 15656 (C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service\target\classes started by amada in C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service)
+''2026-05-28 15:18:06 {main} INFO  c.u.m.h.HistorialServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-28 15:18:06 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-28 15:18:06 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=historial-service, profiles=[default], label=null, version=null, state=null
+''2026-05-28 15:18:08 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-28 15:18:09 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 340 ms. Found 1 JPA repository interface.
+''2026-05-28 15:18:09 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b1e5d385-4b4d-3eb2-ae03-263b5fc2d9fc
+''2026-05-28 15:18:11 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8095 (http)
+''2026-05-28 15:18:11 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-28 15:18:11 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-28 15:18:11 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-28 15:18:11 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5007 ms
+''2026-05-28 15:18:11 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-28 15:18:11 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-28 15:18:11 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-28 15:18:12 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-28 15:18:12 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-28 15:18:12 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@42f2cae8
+''2026-05-28 15:18:12 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-28 15:18:12 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-28 15:18:12 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-28 15:18:14 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-28 15:18:14 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-28 15:18:16 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-28 15:18:16 {main} WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: f8713375-d681-423f-9f01-6ccab69f2d2f
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+''2026-05-28 15:18:16 {main} INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+''2026-05-28 15:18:18 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-28 15:18:18 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-28 15:18:18 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-28 15:18:18 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-28 15:18:18 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1780003098854 with initial instances count: 3
+''2026-05-28 15:18:18 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application HISTORIAL-SERVICE with eureka with status UP
+''2026-05-28 15:18:18 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1780003098870, current=UP, previous=STARTING]
+''2026-05-28 15:18:18 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095: registering service...
+''2026-05-28 15:18:18 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8095 (http) with context path '/'
+''2026-05-28 15:18:18 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8095
+''2026-05-28 15:18:18 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095 - registration status: 204
+''2026-05-28 15:18:19 {main} INFO  c.u.m.h.HistorialServiceApplication - Started HistorialServiceApplication in 15.38 seconds (process running for 16.725)
+''2026-05-28 15:23:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:28:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:33:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:38:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:43:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:48:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:53:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 15:58:18 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:23:04 {HikariPool-1:housekeeper} WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=24m51s432ms799µs300ns).
+''2026-05-28 16:27:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:32:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:37:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:42:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:47:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:52:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 16:57:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:02:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:07:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:12:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:17:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:22:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:27:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:32:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:37:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:42:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:47:40 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:52:38 {main} INFO  c.u.m.h.HistorialServiceApplication - Starting HistorialServiceApplication using Java 17.0.12 with PID 13524 (C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service\target\classes started by amada in C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service)
+''2026-05-28 17:52:38 {main} INFO  c.u.m.h.HistorialServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-28 17:52:38 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-28 17:52:38 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=historial-service, profiles=[default], label=null, version=null, state=null
+''2026-05-28 17:52:41 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-28 17:52:41 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 229 ms. Found 1 JPA repository interface.
+''2026-05-28 17:52:42 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b1e5d385-4b4d-3eb2-ae03-263b5fc2d9fc
+''2026-05-28 17:52:42 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8095 (http)
+''2026-05-28 17:52:42 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-28 17:52:42 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-28 17:52:42 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-28 17:52:42 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3952 ms
+''2026-05-28 17:52:43 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-28 17:52:43 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-28 17:52:43 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-28 17:52:44 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-28 17:52:44 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-28 17:52:44 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3bbc47c9
+''2026-05-28 17:52:44 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-28 17:52:44 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-28 17:52:44 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-28 17:52:46 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-28 17:52:46 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-28 17:52:47 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-28 17:52:48 {main} WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: c1ceb215-79af-4d86-9cf9-48ae2c1fa051
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+''2026-05-28 17:52:48 {main} INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+''2026-05-28 17:52:50 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-28 17:52:50 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-28 17:52:50 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-28 17:52:50 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-28 17:52:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-28 17:52:51 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-28 17:52:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-28 17:52:51 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-28 17:52:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1780012371566 with initial instances count: 5
+''2026-05-28 17:52:51 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application HISTORIAL-SERVICE with eureka with status UP
+''2026-05-28 17:52:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1780012371600, current=UP, previous=STARTING]
+''2026-05-28 17:52:51 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095: registering service...
+''2026-05-28 17:52:51 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8095 (http) with context path '/'
+''2026-05-28 17:52:51 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8095
+''2026-05-28 17:52:51 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095 - registration status: 204
+''2026-05-28 17:52:51 {main} INFO  c.u.m.h.HistorialServiceApplication - Started HistorialServiceApplication in 15.313 seconds (process running for 16.489)
+''2026-05-28 17:57:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:02:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:07:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:12:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:14:41 {http-nio-8095-exec-1} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+''2026-05-28 18:14:41 {http-nio-8095-exec-1} INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+''2026-05-28 18:14:41 {http-nio-8095-exec-1} INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+''2026-05-28 18:14:41 {http-nio-8095-exec-1} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 1
+''2026-05-28 18:14:45 {http-nio-8095-exec-2} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 10
+''2026-05-28 18:14:50 {http-nio-8095-exec-3} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 13
+''2026-05-28 18:15:51 {http-nio-8095-exec-5} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 13
+''2026-05-28 18:15:54 {http-nio-8095-exec-6} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 10
+''2026-05-28 18:17:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:22:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:27:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:32:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:37:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:42:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:47:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 18:52:50 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:22:39 {main} INFO  c.u.m.h.HistorialServiceApplication - Starting HistorialServiceApplication using Java 17.0.12 with PID 21728 (C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service\target\classes started by amada in C:\Users\amada\Downloads\Proyecto-Final-Progra3\Backend(Spring Boot)\Proyecto-Final-Progra-3-master\Hospital_La_Bendicion\microservicios\historial-service)
+''2026-05-28 21:22:39 {main} INFO  c.u.m.h.HistorialServiceApplication - No active profile set, falling back to 1 default profile: "default"
+''2026-05-28 21:22:39 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Fetching config from server at : http://localhost:8888
+''2026-05-28 21:22:39 {main} INFO  o.s.c.c.c.ConfigServerConfigDataLoader - Located environment: name=historial-service, profiles=[default], label=null, version=null, state=null
+''2026-05-28 21:22:41 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+''2026-05-28 21:22:42 {main} INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 278 ms. Found 1 JPA repository interface.
+''2026-05-28 21:22:42 {main} INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=b1e5d385-4b4d-3eb2-ae03-263b5fc2d9fc
+''2026-05-28 21:22:43 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8095 (http)
+''2026-05-28 21:22:43 {main} INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+''2026-05-28 21:22:43 {main} INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.54]
+''2026-05-28 21:22:43 {main} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+''2026-05-28 21:22:43 {main} INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3963 ms
+''2026-05-28 21:22:44 {main} INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+''2026-05-28 21:22:44 {main} INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.49.Final
+''2026-05-28 21:22:44 {main} INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+''2026-05-28 21:22:44 {main} INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+''2026-05-28 21:22:45 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+''2026-05-28 21:22:45 {main} INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7a71ebf1
+''2026-05-28 21:22:45 {main} INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+''2026-05-28 21:22:45 {main} WARN  org.hibernate.orm.deprecation - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+''2026-05-28 21:22:45 {main} INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 18.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+''2026-05-28 21:22:47 {main} INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+''2026-05-28 21:22:47 {main} INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+''2026-05-28 21:22:48 {main} WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+''2026-05-28 21:22:48 {main} WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 1921be31-6a69-4ba1-b09f-3437accc5507
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+''2026-05-28 21:22:48 {main} INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+''2026-05-28 21:22:50 {main} INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+''2026-05-28 21:22:50 {main} WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+''2026-05-28 21:22:50 {main} INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+''2026-05-28 21:22:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+''2026-05-28 21:22:50 {main} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:22:50 {main} INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+''2026-05-28 21:22:51 {main} INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1780024971512 with initial instances count: 5
+''2026-05-28 21:22:51 {main} INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application HISTORIAL-SERVICE with eureka with status UP
+''2026-05-28 21:22:51 {main} INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1780024971527, current=UP, previous=STARTING]
+''2026-05-28 21:22:51 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095: registering service...
+''2026-05-28 21:22:51 {main} INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8095 (http) with context path '/'
+''2026-05-28 21:22:51 {main} INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8095
+''2026-05-28 21:22:51 {DiscoveryClient-InstanceInfoReplicator-%d} INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_HISTORIAL-SERVICE/192.168.1.40:historial-service:8095 - registration status: 204
+''2026-05-28 21:22:51 {main} INFO  c.u.m.h.HistorialServiceApplication - Started HistorialServiceApplication in 13.95 seconds (process running for 15.073)
+''2026-05-28 21:27:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:28:39 {http-nio-8095-exec-2} INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+''2026-05-28 21:28:39 {http-nio-8095-exec-2} INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+''2026-05-28 21:28:39 {http-nio-8095-exec-2} INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 18 ms
+''2026-05-28 21:28:40 {http-nio-8095-exec-2} INFO  c.u.m.h.service.HistorialService - Paciente sofiagarcia5@gmail.com consultando historial del paciente_id 10
+''2026-05-28 21:32:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:37:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:42:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:47:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:52:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 21:57:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:02:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:07:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:12:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:17:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:22:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:27:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:32:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:37:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:39:13 {http-nio-8095-exec-3} INFO  c.u.m.h.service.HistorialService - Paciente sofiagarcia5@gmail.com consultando historial del paciente_id 10
+''2026-05-28 22:39:13 {http-nio-8095-exec-4} INFO  c.u.m.h.service.HistorialService - Paciente sofiagarcia5@gmail.com consultando historial del paciente_id 10
+''2026-05-28 22:39:35 {http-nio-8095-exec-5} INFO  c.u.m.h.service.HistorialService - Paciente sofiagarcia5@gmail.com consultando historial del paciente_id 10
+''2026-05-28 22:42:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:47:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:50:54 {http-nio-8095-exec-7} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 13
+''2026-05-28 22:52:51 {AsyncResolver-bootstrap-executor-%d} INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+''2026-05-28 22:52:54 {http-nio-8095-exec-9} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 13
+''2026-05-28 22:56:37 {http-nio-8095-exec-2} INFO  c.u.m.h.service.HistorialService - Paciente juanAl02@gmail.com consultando historial del paciente_id 13
+'
